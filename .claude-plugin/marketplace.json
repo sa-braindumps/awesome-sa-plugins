@@ -1,0 +1,13 @@
+{
+  "name": "awesome-sa-plugins",
+  "owner": {
+    "name": "shivam"
+  },
+  "plugins": [
+    {
+      "name": "pain-radar",
+      "source": "./plugins/pain-radar",
+      "description": "Tracks workflow friction in Claude Code sessions. Surfaces what's slowing you down, suggests tools, and flags gaps as startup opportunities."
+    }
+  ]
+}
